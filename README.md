@@ -60,7 +60,7 @@ hand_cricket.exe
 ## 📂 Project Structure
 
 ```text
-├── abdulkhalique.c      # Main cross-platform source code (Linux & Windows)
+├── main.c      # Main cross-platform source code (Linux & Windows)
 ├── 1v1game.txt          # Persistent match records for 1 vs 1 games
 ├── 11v11game.txt        # Persistent match records for 11 vs 11 team games
 └── README.md            # Project documentation
