@@ -35,7 +35,7 @@ A feature-rich, interactive **Hand Cricket Game** written in C as a Programming 
 
 Compile using `gcc`:
 ```bash
-gcc -Wall -Wextra abdulkhalique.c -o hand_cricket
+gcc -Wall -Wextra main.c -o hand_cricket
 ./hand_cricket
 ```
 
@@ -43,13 +43,13 @@ gcc -Wall -Wextra abdulkhalique.c -o hand_cricket
 
 #### Using MinGW / GCC:
 ```cmd
-gcc abdulkhalique.c -o hand_cricket.exe
+gcc main.c -o hand_cricket.exe
 hand_cricket.exe
 ```
 
 #### Using MSVC (Developer Command Prompt):
 ```cmd
-cl abdulkhalique.c /Fe:hand_cricket.exe
+cl main.c /Fe:hand_cricket.exe
 hand_cricket.exe
 ```
 
